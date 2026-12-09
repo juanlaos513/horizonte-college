@@ -1,0 +1,6 @@
+.proceso { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; align-items: center; margin-bottom: 24px; }
+.proceso img { border-radius: 10px; }
+.proceso ol { padding-left: 20px; font-size: 0.9rem; line-height: 1.7; }
+.tabla { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.9rem; }
+.tabla th { background: var(--azul-oscuro); color: #fff; text-align: left; padding: 10px; }
+.tabla td { padding: 10px; border-bottom: 1px solid #e5e8ef; }

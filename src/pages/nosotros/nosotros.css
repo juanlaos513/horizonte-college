@@ -1,0 +1,5 @@
+.quienes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; align-items: center; margin-bottom: 24px; }
+.quienes img { border-radius: 10px; }
+.quienes p { font-size: 0.9rem; }
+.tarjeta h3 { color: var(--azul); margin-bottom: 6px; }
+.tarjeta ul { padding-left: 18px; font-size: 0.9rem; }
