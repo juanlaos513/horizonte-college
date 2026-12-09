@@ -27,4 +27,4 @@ Migración del sitio HTML del Colegio Horizonte a una SPA con React + Vite.
 npm install
 npm run dev
 
-Abrir http://localhost:5173
+Abrir http://localhost:5173# horizonte-college
