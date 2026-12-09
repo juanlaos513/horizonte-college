@@ -1,0 +1,4 @@
+.footer { background: #112b57; color: #fff; padding: 24px 16px; margin-top: 24px; }
+.footer__contenido { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.footer h3 { color: var(--amarillo); font-size: 0.95rem; margin-bottom: 6px; }
+.footer p { font-size: 0.85rem; }
