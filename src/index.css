@@ -1,0 +1,27 @@
+:root {
+  --azul-oscuro: #153e75;
+  --azul: #2a8cc9;
+  --amarillo: #ffc928;
+  --fondo: #f3f5fa;
+  --texto: #222;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; background: var(--fondo); color: var(--texto); }
+img { max-width: 100%; display: block; }
+h1, h2, h3 { color: var(--azul-oscuro); }
+
+.main { max-width: 1000px; margin: 0 auto; padding: 24px 16px; }
+.main h2 { margin-bottom: 16px; }
+
+.boton {
+  display: inline-block; background: var(--amarillo); color: var(--azul-oscuro);
+  border: none; border-radius: 6px; padding: 10px 20px;
+  font-weight: 700; text-decoration: none; cursor: pointer;
+}
+.boton:hover { filter: brightness(0.95); }
+
+.tarjeta {
+  background: #fff; border-radius: 8px; padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
